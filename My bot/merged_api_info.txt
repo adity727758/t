@@ -1,0 +1,11 @@
+MERGED API SERVER INFO
+==================================================
+Local Access: http://localhost:5000
+Local Network: http://10.0.2.176:5000
+
+⭐ NGROK URL: https://23be-4-240-39-196.ngrok-free.app
+
+Endpoints:
+  Attack: https://23be-4-240-39-196.ngrok-free.app/api/attack?api_key=KEY&target=IP&port=PORT&time=TIME
+  Verify: https://23be-4-240-39-196.ngrok-free.app/verify
+  Check: https://23be-4-240-39-196.ngrok-free.app/check/KEY

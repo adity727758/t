@@ -1,0 +1,11 @@
+DUMMY API SERVER INFO (Key Manager Integrated)
+==================================================
+Local Access: http://localhost:5000
+Local Network: http://10.0.2.176:5000
+
+⭐ USE THIS NGROK URL:
+API_URL=https://23be-4-240-39-196.ngrok-free.app
+
+==================================================
+USERS NEED THEIR OWN API KEYS FROM /apikey COMMAND
+Example API_KEY format: KEY_a1b2c3d4_e5f6g7h8
